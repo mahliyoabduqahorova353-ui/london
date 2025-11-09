@@ -1,0 +1,263 @@
+@import "./mixin";
+@import "./variables";
+
+header {
+  .head-site {
+    background-color: $pr-color;
+    .container {
+      .head {
+        @include flex-all;
+        padding-top: 90px;
+        width: 100%;
+        .head-left {
+          span {
+            font-family: "Open Sans", sans-serif;
+            color: $wht;
+            font-size: 18px;
+            padding-bottom: 150px;
+          }
+          h1 {
+            color: $wht;
+            padding-top: 70px;
+            padding-bottom: 2%;
+            font-size: 60px;
+            font-family: $font1;
+          }
+          p {
+            color: $wht;
+            padding-bottom: 30px;
+          }
+          button {
+            @include btn;
+            &:hover {
+              background-color: $wht;
+              transition: 1s;
+              color: $pr-color;
+            }
+          }
+        }
+        .head-right {
+          img {
+            width: 100%;
+            padding-bottom: 25px;
+          }
+        }
+      }
+    }
+  }
+}
+main {
+  .main-top {
+    background-color: #f6efef;
+    .container {
+      .main {
+        padding: 50px 0px 80px;
+        h1 {
+          color: $pr-color;
+          font-size: 40px;
+        }
+        .asosiy {
+          @include grid-all;
+          .main-cours {
+            margin-top: 40px;
+            border: 2px solid rgb(172, 172, 239);
+            border-radius: 20px;
+            .mainx {
+              p {
+                font-size: "Open Sans", sans-serif;
+                text-align: center;
+              }
+              h4 {
+                padding-bottom: 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .container {
+    h1 {
+      color: $pr-color;
+      margin-top: 70px;
+      font-size: 40px;
+    }
+    .buton {
+      @include grid-all;
+      margin-top: 50px;
+      width: 100%;
+      button {
+        @include btn;
+        font-size: 15px;
+        &:hover {
+          background-color: $wht;
+          transition: 1s;
+          color: $pr-color;
+        }
+      }
+    }
+    .cards {
+      @include grid-all;
+      margin-top: 50px;
+      margin-bottom: 50px;
+      .card {
+        border: 2px solid rgb(172, 172, 239);
+        border-radius: 20px;
+        .mainx {
+          p {
+            text-align: center;
+          }
+        }
+      }
+    }
+  }
+  .mainy {
+    width: 100%;
+    margin-bottom: 40px;
+    background-color: #f6efef;
+    .container {
+      .main-card {
+        center {
+          h4 {
+            padding-top: 50px;
+          }
+          h1 {
+            margin-top: -5px;
+            padding-bottom: 50px;
+          }
+        }
+        .main-topp {
+          @include flex-all;
+          padding-bottom: 60px;
+          .hover {
+            border: 2px solid rgb(172, 172, 239);
+            border-radius: 15px;
+            h3 {
+              padding-bottom: 20px;
+              padding-top: 20px;
+            }
+            p {
+              padding-bottom: 5px;
+            }
+            .icon {
+              @include flex-all;
+            }
+          }
+        }
+      }
+    }
+  }
+  .container {
+    .grid {
+      margin-bottom: 50px;
+      .Mahliyo {
+        @include grid-all;
+        margin-left: 30px;
+        .grid-and {
+          border: 2px solid rgb(172, 172, 239);
+          width: 400px;
+          border-radius: 20px;
+          padding-bottom: 20px;
+          margin-left: 30px;
+          text-transform: capitalize;
+          .bottom {
+            @include flex-all;
+            button {
+              padding: 10px 45px;
+              border: 2px solid $wht;
+              background-color: $wht;
+              border-radius: 25px;
+              font-weight: 600;
+              font-size: 16px;
+              line-height: 175%;
+              letter-spacing: 5%;
+              color: $pr-color;
+              &:hover {
+                color: $wht;
+                background-color: $pr-color;
+                transition: 1s;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  img {
+    width: 100%;
+  }
+  .container {
+    .cardlar {
+      margin-top: 50px;
+      @include grid-all;
+      .card {
+        padding-top: 70px;
+        h4 {
+          font-size: 20px;
+          padding-top: 30px;
+          padding-bottom: 20px;
+        }
+        h2 {
+          font-size: 28px;
+          padding-bottom: 15px;
+        }
+      }
+      .card1 {
+        @include flex-all;
+        gap: 20px;
+      }
+    }
+  }
+}
+
+@media (max-width: 780px) {
+  header,
+  .head-site,
+  .container,
+  .head,
+  .head-left,
+  span,
+  h1,
+  p,
+  button,
+  .head-right,
+  img {
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .mainy,
+  .container,
+  .mian-card,
+  center,
+  h4,
+  h1,
+  .main-top,
+  .hover,
+  .container,
+  h3,
+  p,
+  .icon,
+  h5 {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .container,
+  .cardlar,
+  .card,
+  h4,
+  h2,
+  p,
+  .card1,
+  img {
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+  }
+}

@@ -1,0 +1,268 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+header .head-site {
+  background-color: #bb2339;
+}
+header .head-site .container .head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 90px;
+  width: 100%;
+}
+header .head-site .container .head .head-left span {
+  font-family: "Open Sans", sans-serif;
+  color: #fff;
+  font-size: 18px;
+  padding-bottom: 150px;
+}
+header .head-site .container .head .head-left h1 {
+  color: #fff;
+  padding-top: 70px;
+  padding-bottom: 2%;
+  font-size: 60px;
+  font-family: "Open Sans", sans-serif;
+}
+header .head-site .container .head .head-left p {
+  color: #fff;
+  padding-bottom: 30px;
+}
+header .head-site .container .head .head-left button {
+  padding: 10px 45px;
+  border: 2px solid #fff;
+  background-color: #bb2339;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 5%;
+  color: #fff;
+}
+header .head-site .container .head .head-left button:hover {
+  background-color: #fff;
+  transition: 1s;
+  color: #bb2339;
+}
+header .head-site .container .head .head-right img {
+  width: 100%;
+  padding-bottom: 25px;
+}
+
+main .main-top {
+  background-color: #f6efef;
+}
+main .main-top .container .main {
+  padding: 50px 0px 80px;
+}
+main .main-top .container .main h1 {
+  color: #bb2339;
+  font-size: 40px;
+}
+main .main-top .container .main .asosiy {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 30px;
+}
+main .main-top .container .main .asosiy .main-cours {
+  margin-top: 40px;
+  border: 2px solid rgb(172, 172, 239);
+  border-radius: 20px;
+}
+main .main-top .container .main .asosiy .main-cours .mainx p {
+  font-size: "Open Sans", sans-serif;
+  text-align: center;
+}
+main .main-top .container .main .asosiy .main-cours .mainx h4 {
+  padding-bottom: 20px;
+}
+main .container h1 {
+  color: #bb2339;
+  margin-top: 70px;
+  font-size: 40px;
+}
+main .container .buton {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+  width: 100%;
+}
+main .container .buton button {
+  padding: 10px 45px;
+  border: 2px solid #fff;
+  background-color: #bb2339;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 5%;
+  color: #fff;
+  font-size: 15px;
+}
+main .container .buton button:hover {
+  background-color: #fff;
+  transition: 1s;
+  color: #bb2339;
+}
+main .container .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .container .cards .card {
+  border: 2px solid rgb(172, 172, 239);
+  border-radius: 20px;
+}
+main .container .cards .card .mainx p {
+  text-align: center;
+}
+main .mainy {
+  width: 100%;
+  margin-bottom: 40px;
+  background-color: #f6efef;
+}
+main .mainy .container .main-card center h4 {
+  padding-top: 50px;
+}
+main .mainy .container .main-card center h1 {
+  margin-top: -5px;
+  padding-bottom: 50px;
+}
+main .mainy .container .main-card .main-topp {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 60px;
+}
+main .mainy .container .main-card .main-topp .hover {
+  border: 2px solid rgb(172, 172, 239);
+  border-radius: 15px;
+}
+main .mainy .container .main-card .main-topp .hover h3 {
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+main .mainy .container .main-card .main-topp .hover p {
+  padding-bottom: 5px;
+}
+main .mainy .container .main-card .main-topp .hover .icon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .container .grid {
+  margin-bottom: 50px;
+}
+main .container .grid .Mahliyo {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 30px;
+  margin-left: 30px;
+}
+main .container .grid .Mahliyo .grid-and {
+  border: 2px solid rgb(172, 172, 239);
+  width: 400px;
+  border-radius: 20px;
+  padding-bottom: 20px;
+  margin-left: 30px;
+  text-transform: capitalize;
+}
+main .container .grid .Mahliyo .grid-and .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .container .grid .Mahliyo .grid-and .bottom button {
+  padding: 10px 45px;
+  border: 2px solid #fff;
+  background-color: #fff;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 5%;
+  color: #bb2339;
+}
+main .container .grid .Mahliyo .grid-and .bottom button:hover {
+  color: #fff;
+  background-color: #bb2339;
+  transition: 1s;
+}
+main img {
+  width: 100%;
+}
+main .container .cardlar {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 30px;
+}
+main .container .cardlar .card {
+  padding-top: 70px;
+}
+main .container .cardlar .card h4 {
+  font-size: 20px;
+  padding-top: 30px;
+  padding-bottom: 20px;
+}
+main .container .cardlar .card h2 {
+  font-size: 28px;
+  padding-bottom: 15px;
+}
+main .container .cardlar .card1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+@media (max-width: 780px) {
+  header,
+  .head-site,
+  .container,
+  .head,
+  .head-left,
+  span,
+  h1,
+  p,
+  button,
+  .head-right,
+  img {
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+    justify-content: center;
+  }
+  .mainy,
+  .container,
+  .mian-card,
+  center,
+  h4,
+  h1,
+  .main-top,
+  .hover,
+  .container,
+  h3,
+  p,
+  .icon,
+  h5 {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+  }
+  .container,
+  .cardlar,
+  .card,
+  h4,
+  h2,
+  p,
+  .card1,
+  img {
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+  }
+}

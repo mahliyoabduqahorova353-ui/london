@@ -1,0 +1,114 @@
+@import "./mixin";
+@import "./variables";
+
+main {
+  .container {
+    .link {
+      background-color: $pr-color;
+      a {
+        color: #000;
+        padding-top: 150px;
+        &:hover {
+          color: $pr-color;
+        }
+      }
+    }
+    .center {
+      h1 {
+        margin-top: 100px;
+        color: #000;
+        text-align: center;
+        font-size: 60px;
+      }
+    }
+  }
+  .container {
+    .main-cours {
+      @include flex-all;
+      .main-right {
+        margin-bottom: 200px;
+        .container {
+          background-color: rgb(245, 240, 240);
+          margin-top: 30px;
+          margin-bottom: -30px;
+          width: 300px;
+          height: 70px;
+          border-radius: 15px;
+          .main-icon {
+            margin-top: 80px;
+            width: 70px;
+            height: 70px;
+            border-radius: 50px;
+            background-color: rgb(211, 206, 206);
+            i {
+              margin-top: 25px;
+              margin-left: 22px;
+            }
+          }
+          .main-lorem {
+            margin-top: -60px;
+            margin-left: 85px;
+          }
+        }
+      }
+      .main-left {
+        margin-top: 80px;
+        margin-bottom: 200px;
+        border: 2px solid rgb(211, 206, 206);
+        border-radius: 15px;
+        padding-bottom: 15px;
+        .container {
+          h2 {
+            font-size: 35px;
+            padding-bottom: 10px;
+          }
+          p {
+            padding-bottom: 8px;
+          }
+          input {
+            width: 280px;
+            height: 45px;
+            margin: 0px 7px 10px 0px;
+            padding-left: 10px;
+            border-radius: 7px;
+            outline: none;
+            border: 2px solid rgb(211, 206, 206);
+          }
+          textarea {
+            width: 570px;
+            height: 300px;
+            border: 2px solid rgb(211, 206, 206);
+            border-radius: 7px;
+            padding-left: 10px;
+            padding-top: 7px;
+            resize: none;
+            outline: none;
+          }
+        }
+      }
+    }
+  }
+  .container{
+   ifreme{
+    width: 1000px;
+    height: 700px;
+   }
+  }
+}
+
+
+@media (max-width:780px) {
+    .container,
+    .main-cours,
+    .main-left,
+    .main-right,
+    .main-icon,
+    .main-lorem,
+    i,h3,p,
+    h2,input,textarea{
+        flex-wrap: wrap;
+        text-align: center;
+        gap: 20px;
+        justify-content: center;
+    }
+}

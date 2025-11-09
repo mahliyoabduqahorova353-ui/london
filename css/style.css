@@ -1,0 +1,190 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header nav {
+  background: #bb2339;
+  padding: 10px 0 10px;
+  width: 100%;
+  position: fixed;
+  z-index: 999;
+}
+header nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav .container li {
+  list-style-type: none;
+  display: inline;
+  margin-right: 30px;
+}
+header nav .container li a {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 4%;
+  color: #fff;
+}
+header nav .container button {
+  padding: 10px 45px;
+  border: 2px solid #fff;
+  background-color: #bb2339;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 5%;
+  color: #fff;
+}
+header nav .container .mobile-menu {
+  display: none;
+  position: relative;
+}
+header nav .container .mobile-menu .menu-line {
+  cursor: pointer;
+}
+header nav .container .mobile-menu .menu-line .menu-item {
+  width: 50px;
+  height: 5px;
+  background-color: #fff;
+  margin: 5px 0;
+}
+header nav .container .mobile-menu .mobile-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #bb2339;
+  padding: 20px;
+  min-width: 200px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+header nav .container .mobile-menu .mobile-content ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+header nav .container .mobile-menu .mobile-content ul li {
+  display: block;
+  margin-right: 0;
+}
+header nav .container .mobile-menu .mobile-content ul li a {
+  display: block;
+  padding: 5px 0;
+  transition: opacity 0.3s;
+}
+header nav .container .mobile-menu .mobile-content ul li a:hover {
+  opacity: 0.8;
+}
+header nav .container .mobile-menu .mobile-content ul button {
+  margin-top: 10px;
+  width: 100%;
+}
+header nav .container .mobile-menu:hover .mobile-content {
+  display: block;
+}
+
+footer .fut {
+  width: 100%;
+}
+footer .fut .container .fut-on .fut-top {
+  margin-top: 50px;
+  background-color: #bb2339;
+  position: relative;
+  text-align: center;
+  border-radius: 15px;
+  margin-bottom: -80px;
+  border: 2px solid rgb(172, 172, 239);
+}
+footer .fut .container .fut-on .fut-top h4 {
+  color: #fff;
+  padding-top: 30px;
+  padding-bottom: 13px;
+}
+footer .fut .container .fut-on .fut-top h2 {
+  color: #fff;
+  padding-bottom: 3px;
+}
+footer .fut .container .fut-on .fut-top p {
+  color: #fff;
+  padding-bottom: 10px;
+}
+footer .fut .container .fut-on .fut-top form {
+  padding: 0px 30px 25px;
+}
+footer .fut .container .fut-on .fut-top input {
+  width: 300px;
+  height: 48px;
+  padding-left: 15px;
+  border-radius: 50px;
+  outline: none;
+  border: 2px solid rgb(172, 172, 239);
+}
+footer .fut .container .fut-on .fut-top button {
+  padding: 10px 45px;
+  border: 2px solid #fff;
+  background-color: #bb2339;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 5%;
+  color: #fff;
+  margin-top: 15px;
+}
+footer .fut .container .fut-on .fut-top button:hover {
+  background-color: #fff;
+  transition: 1s;
+  color: #bb2339;
+}
+footer .foot-dawn {
+  background-color: #bb2339;
+  width: 100%;
+  height: 300px;
+}
+footer .foot-dawn .container .fut-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer .foot-dawn .container .fut-bottom .foot-card {
+  color: #fff;
+  padding-top: 120px;
+}
+footer .foot-dawn .container .fut-bottom .foot-card h3 {
+  padding-bottom: 20px;
+}
+footer .foot-dawn .container .fut-bottom .foot-card p {
+  padding-bottom: 10px;
+}
+footer .foot-dawn .container .fut-bottom .foot-card img {
+  padding-bottom: 20px;
+}
+footer center p {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+  }
+  nav .mobile-menu {
+    display: block !important;
+  }
+}
